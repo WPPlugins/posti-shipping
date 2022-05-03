@@ -6,7 +6,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-"
 "pakettikauppa\n"
 "POT-Creation-Date: 2020-09-29 13:55+0000\n"
-"PO-Revision-Date: 2021-12-20 07:43+0000\n"
+"PO-Revision-Date: 2022-05-02 12:39+0000\n"
 "Last-Translator: \n"
 "Language-Team: Finnish\n"
 "Language: fi\n"
@@ -16,58 +16,51 @@ msgstr ""
 "X-Generator: Loco https://localise.biz/\n"
 "X-Domain: woo-pakettikauppa\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Loco-Version: 2.5.5; wp-5.8.1"
-
-#: core/class-admin.php:200
-msgid ""
-"\"Country of origin\" means the country where the goods originated, e.g. "
-"were produced/manufactured or assembled."
-msgstr ""
-"Tavaran alkuperämaa, jolla on usein merkitystä tuontimaksuja ja veroja "
-"laskettaessa."
+"X-Loco-Version: 2.6.1; wp-5.9.3"
 
 #. %s: Vendor full name
-#: core/class-admin.php:423
+#: core/class-admin.php:426
 #, php-format
 msgid ""
 "%s has been installed/updated but no shipping methods are currently active!"
 msgstr ""
+"%s on asennettu/päivitetty, mutta yhtään toimitustapaa ei ole konfiguroitu!"
 
 #. %s: Vendor full name
-#: core/class-text.php:421
+#: core/class-text.php:424
 #, php-format
 msgid "%s requires WooCommerce to be installed and activated!"
-msgstr ""
-
-#. %s: Vendor name
-#: core/class-admin.php:555
-#, php-format
-msgid "%s Shipping"
-msgstr ""
+msgstr "%s vaatii että WooCommerce on asennettu ja aktiivinen!"
 
 #. %s: Vendor full name
 #: core/class-text.php:27
 #, php-format
-msgid "%s&rsaquo; Setup Wizard"
-msgstr ""
+msgid "%s Setup Wizard"
+msgstr "Ohjattu asennus: %s"
 
-#: core/class-text.php:461
+#. %s: Vendor name
+#: core/class-admin.php:573
+#, php-format
+msgid "%s Shipping"
+msgstr "Toimitus: %s"
+
+#: core/class-text.php:464
 msgid "Add additional text on labels"
 msgstr "Lisää sisältöä pakettikortin lisätietoihin"
 
-#: core/class-text.php:295
+#: core/class-text.php:298
 msgid "Add selected pickup point information to the order completed email"
 msgstr "Liitä noutopisteen tiedot \"Tilaus valmis\" sähköpostiin"
 
-#: core/class-text.php:291
+#: core/class-text.php:294
 msgid "Add tracking link to the order completed email"
 msgstr "Liitä seurantatunnus \"Tilaus valmis\" sähköpostiin"
 
-#: core/class-admin.php:879
+#: core/class-admin.php:953
 msgid "Additional services"
 msgstr "Lisäpalvelut"
 
-#: core/class-text.php:408
+#: core/class-text.php:411
 msgid "Advanced settings"
 msgstr "Kehittyneet ominaisuudet"
 
@@ -75,30 +68,35 @@ msgstr "Kehittyneet ominaisuudet"
 msgid "After which amount shipping is free."
 msgstr "Summa minkä jälkeen toimitus on ilmainen."
 
+#: core/class-product.php:299
+msgid "Amount of hazardous subtances in the product as grams."
+msgstr "Vaaralliset aineiden määrä tuotteeessa grammoina."
+
 #: core/class-shipment.php:190
 msgid "An error occurred while checking API credentials"
 msgstr ""
 "Tapahtui virhe API-tunnuksia varmistaessa. Tarkista, että API-tunnukset ovat "
 "syötetty oikein"
 
-#: core/class-text.php:429
+#: core/class-text.php:432
 msgid "An error occurred while searching for pickup points."
 msgstr "Noutopisteitä haettaessa tapahtui virhe."
 
-#: core/class-frontend.php:171
+#: core/class-frontend.php:158
 msgid "An error occurred. Please try again later."
 msgstr "Toimenpide epäonnistui! Kokeile uudelleen."
 
 #. %s: Error message
-#: core/class-admin.php:461 core/class-admin.php:1276 core/class-admin.php:1312
-#: core/class-admin.php:1346 core/class-shipment.php:258
+#: core/class-shipment.php:274 core/class-admin.php:464
+#: core/class-admin.php:1386 core/class-admin.php:1422
+#: core/class-admin.php:1456
 #, php-format
 msgid "An error occurred: %s"
 msgstr "Tapahtui virhe: %s"
 
-#: core/class-shipping-method.php:190
+#: core/class-shipping-method.php:151
 msgid "API error!"
-msgstr ""
+msgstr "Tapahtui virhe rajapinnassa!"
 
 #: core/class-shipment.php:157
 msgid "API is good"
@@ -112,11 +110,11 @@ msgstr "Käyttäjätunnus (API key)"
 #: core/class-text.php:251
 #, php-format
 msgid "API key provided by %1$s"
-msgstr "Pakettikaupalta saatu käyttäjätunnus"
+msgstr "API käyttäjätunnus (Saatu: %1$s)"
 
 #: core/class-check-tool.php:103
 msgid "API login information"
-msgstr ""
+msgstr "Rajapinnan käyttäjätiedot"
 
 #: core/class-text.php:257
 msgid "API secret"
@@ -130,17 +128,17 @@ msgstr "Pakettikaupalta saatu salainen avain"
 
 #: core/class-shipment.php:161
 msgid "Bad API key or API secret"
-msgstr "API-tunnukset eivät toimineet"
+msgstr "Rajapinnan käyttäjätunnus ja/tai salasana väärin"
 
-#: core/class-text.php:400
+#: core/class-text.php:403
 msgid "Bank account number for Cash on Delivery (IBAN)"
 msgstr "Postiennakko: tilinumero IBAN-muodossa"
 
-#: core/class-text.php:404
+#: core/class-text.php:407
 msgid "BIC code for Cash on Delivery"
 msgstr "Postiennakko: tilin BIC-koodi"
 
-#: core/class-text.php:324
+#: core/class-text.php:327
 msgid "Browser"
 msgstr "Selainikkunaan"
 
@@ -150,31 +148,33 @@ msgstr "Lähetykseen liittyvä postiennakkomaksu on suoritettu"
 
 #: core/class-check-tool.php:107
 msgid "Cached token"
-msgstr ""
+msgstr "Token välimuistissa"
 
 #: core/class-text.php:63
 msgid ""
 "Can not connect to server - please check API credentials, servers error log "
 "and firewall settings."
 msgstr ""
+"Ei saada yhteyttä palvelimeen - tarkista API-tunnukset, palvelimen vikaloki "
+"ja palomuuriasetukset."
 
-#: core/class-admin.php:1369
+#: core/class-admin.php:1486
 msgid "Cannot find shipment with given shipment number."
 msgstr "Lähetystä ei löytynyt annetulla seurantanumerolla."
 
-#: core/class-admin.php:357
+#: core/class-admin.php:352
 msgid "Cannot find shipments with given shipment numbers."
 msgstr "Lähetystä ei löytynyt annetuilla seurantanumeroilla."
 
-#: core/class-text.php:396
+#: core/class-text.php:399
 msgid "Cash on Delivery (COD) Settings"
 msgstr "Postiennakkoasetukset"
 
 #: core/class-check-tool.php:98
 msgid "Checking URL "
-msgstr ""
+msgstr "Tarkistetaan osoitetta"
 
-#: core/class-frontend.php:420
+#: templates/pakettikauppa/checkout-pickup.php:22
 msgid "Choose one of pickup points close to the address you entered:"
 msgstr "Valitse noutopiste joka on lähellä antamaasi osoitetta:"
 
@@ -192,42 +192,42 @@ msgstr "Jatka"
 
 #: core/class-check-tool.php:154 core/class-check-tool.php:159
 msgid "Could not load plugin's file"
-msgstr ""
+msgstr "Ei voitu ladata lisäosan tiedostoa"
 
 #: core/class-check-tool.php:164
 msgid "Could not read version"
-msgstr ""
+msgstr "Ei voitu lukea lisäosan versiota"
 
-#: core/class-admin.php:198
+#: core/class-product.php:283
 msgid "Country of origin"
 msgstr "Tavaran alkuperämaa"
 
-#: core/class-admin.php:1026
+#: core/class-admin.php:1114
 msgid "Create"
 msgstr "Luo pakettikortti"
 
-#: core/class-admin.php:269 core/class-admin.php:272
+#: core/class-admin.php:261 core/class-admin.php:264
 msgid "Create and fetch shipping labels"
 msgstr "Luo ja hae pakettikortit"
 
-#: core/class-admin.php:738
+#: core/class-admin.php:809
 msgid "Create for products"
 msgstr "Luo tuotteille"
 
-#: core/class-admin.php:710
+#: core/class-admin.php:780
 msgid "Create Return Label"
 msgstr "Luo palautuspakettikortti"
 
-#: core/class-admin.php:304
+#: core/class-admin.php:296
 msgid "Create shipping label"
 msgstr "Luo ja hae pakettikortti"
 
-#: core/class-text.php:307
+#: core/class-text.php:310
 msgid "Create shipping labels automatically"
 msgstr "Luo pakettikortit automaattisesti"
 
 #. 1: Shipping service title 2: Shipment tracking code 3: Shipping label URL 4: Shipment tracking URL
-#: core/class-shipment.php:359
+#: core/class-shipment.php:375
 #, php-format
 #| msgid "Created Pakettikauppa %1$s shipment.<br>%2$s<br>%1$s - %3$s<br>%4$s"
 msgid "Created %1$s shipment.<br>%2$s<br>%1$s - %3$s<br>%4$s"
@@ -239,17 +239,17 @@ msgstr "Tunnukset"
 
 #: core/class-check-tool.php:79
 msgid "Curl extension"
-msgstr ""
+msgstr "Curl laajennus"
 
 #: core/class-check-tool.php:184
 msgid "Curl not installed"
-msgstr ""
+msgstr "Curlia ei ole asennettu"
 
-#: core/class-text.php:437
+#: core/class-text.php:440
 msgid "Custom pickup address"
 msgstr "Hae vaihtoehtoista noutopistettä"
 
-#: core/class-admin.php:1020
+#: core/class-admin.php:1107
 msgid "Custom shipping..."
 msgstr "Muu toimitustapa..."
 
@@ -261,35 +261,39 @@ msgstr "Muokkaa tilauksen prosessointivaihetta."
 msgid "Default shipping class cost"
 msgstr "Oletushinta toimitusluokalle"
 
-#: core/class-admin.php:672 core/class-admin.php:698
+#: core/class-admin.php:741 core/class-admin.php:768
 msgid "Delete"
 msgstr "Poista"
 
 #. %%s: tracking code
-#: core/class-admin.php:1302
+#: core/class-admin.php:1412
 #, php-format
 msgid "Deleted %1$s return label %2$s."
-msgstr ""
+msgstr "Poistettiin %1$s palautuskortti %2$s."
 
 #. %1$s: Vendor name, %2$s: tracking code
-#: core/class-admin.php:1269
+#: core/class-admin.php:1379
 #, php-format
 msgid "Deleted %1$s shipping label %2$s."
-msgstr ""
+msgstr "Poistettiin %1$s pakettikortti %2$s."
 
 #. %1$s: Vendor name, %2$s: Error message
-#: core/class-admin.php:1319
+#: core/class-admin.php:1429
 #, php-format
 msgid "Deleting %1$s return label failed! Errors: %2$s"
-msgstr ""
+msgstr "Palautuskortin %1$s  poistaminen epäonnistui! Virheviesti: %2$s"
 
 #. %1$s: Vendor name, %2$s: Error message
-#: core/class-admin.php:1283
+#: core/class-admin.php:1393
 #, php-format
 msgid "Deleting %1$s shipment failed! Errors: %2$s"
-msgstr ""
+msgstr "Pakettikortin %1$s poistaminen epäonnistui! Virheviesti: %2$s"
 
-#: core/class-text.php:328
+#: core/class-product.php:291
+msgid "DG weight (g)"
+msgstr "VAK paino (g)"
+
+#: core/class-text.php:331
 msgid "Download"
 msgstr "Ladattavaksi"
 
@@ -297,17 +301,21 @@ msgstr "Ladattavaksi"
 msgid "Edit to select shipping company and shipping prices."
 msgstr "Muokkaa jotta voit valita toimitusyhtiön ja -hinnat."
 
-#: core/class-admin.php:570
+#: core/class-admin.php:637
 msgid "Email"
-msgstr ""
+msgstr "Sähköpostiosoite"
 
-#: core/class-frontend.php:377
+#: core/class-frontend.php:366
 msgid "Empty postcode. Please check your address information."
 msgstr "Ei postinumeroa. Ole hyvä ja tarkista osoitetietosi."
 
-#: core/class-shipment.php:783
+#: core/class-admin.php:1480
+msgid "Error"
+msgstr "Virhe"
+
+#: core/class-shipment.php:809
 msgid "error"
-msgstr ""
+msgstr "virhe"
 
 #: core/class-shipment.php:95
 msgid "Exception"
@@ -326,29 +334,33 @@ msgid "Failed to connect with server"
 msgstr "Yhteyttä palvelimeen ei saatu"
 
 #. %s: Error message
-#: core/class-shipment.php:267 core/class-shipment.php:272
+#: core/class-shipment.php:283 core/class-shipment.php:288
 msgid "Failed to create shipment."
-msgstr ""
+msgstr "Lähetyksen luominen epäonnistui"
 
 #. %s: Error message
-#: core/class-shipment.php:253
+#: core/class-shipment.php:269
 #, php-format
 msgid "Failed to create shipment. Errors: %s"
-msgstr ""
+msgstr "Lähetyksen luominen epäonnistui. Errors: %s"
+
+#: core/class-admin.php:1479
+msgid "Failed to get shipment label."
+msgstr "Pakettikortin hakeminen epäonnistui"
 
 #: core/class-check-tool.php:228
 msgid "Found and works."
-msgstr ""
+msgstr "Löytyi ja toimii"
 
 #: core/class-check-tool.php:226
 msgid "Found, but does not work. Deleted."
-msgstr ""
+msgstr "Löytyi, mutta ei toimi. Poistettiin."
 
 #: core/class-text.php:102
 msgid "Free shipping tier"
 msgstr "Ilmaisen toimituksen raja"
 
-#: core/class-admin.php:190
+#: core/class-product.php:276
 msgid "HS tariff number"
 msgstr "CN nimike"
 
@@ -358,9 +370,9 @@ msgstr "https://github.com/Seravo/woo-pakettikauppa"
 
 #. Author URI of the plugin
 msgid "https://pakettikauppa.fi/"
-msgstr ""
+msgstr "https://pakettikauppa.fi/"
 
-#: core/class-text.php:433
+#: core/class-text.php:436
 msgid ""
 "If none of your preferred pickup points are listed, fill in a custom address "
 "above and select another pickup point."
@@ -392,7 +404,7 @@ msgstr ""
 msgid "includes pickup points"
 msgstr "sisältää noutopisteet"
 
-#: core/class-text.php:392
+#: core/class-text.php:395
 msgid "Info-code for shipments"
 msgstr "Lähetyksien info-koodi"
 
@@ -402,15 +414,17 @@ msgstr "Lähetyksestä on lähetetty saapumisilmoitus"
 
 #: core/class-check-tool.php:117
 msgid "Installed"
-msgstr ""
+msgstr "Asennettu"
 
 #. %s: Postcode
-#: core/class-frontend.php:383
+#: core/class-frontend.php:370
 #, php-format
 msgid "Invalid postcode \"%1$s\". Please check your address information."
-msgstr "Virheellinen postinumero ”%1$s”. Ole hyvä ja tarkista osoitetietosi."
+msgstr ""
+"Väärä postinumero \"%1$s\". Tarkista että osoite tiedot ovat oikein ja että "
+"postinumero ja -toimipaikka ovat oikeinpäin."
 
-#: core/class-admin.php:1195
+#: core/class-admin.php:1298
 msgid ""
 "It is not allowed to create a return label when shipping labels not exists"
 msgstr ""
@@ -448,11 +462,11 @@ msgstr "Lähetys palautuu lähettäjälle"
 msgid "Item not delivered – delivery attempt made"
 msgstr "Lähetystä ei ole toimitettu – luovutusyritys on tehty"
 
-#: core/class-admin.php:633 core/class-admin.php:694
+#: core/class-admin.php:702 core/class-admin.php:764
 msgid "Label code"
 msgstr "Asiointikoodi"
 
-#: core/class-shipment.php:376
+#: core/class-shipment.php:392
 msgid "Label posted to URL successfully."
 msgstr "Pakettikortti lähetetty URLiin onnistuneesti."
 
@@ -460,7 +474,7 @@ msgstr "Pakettikortti lähetetty URLiin onnistuneesti."
 msgid "Let's start!"
 msgstr "Aloita!"
 
-#: core/class-text.php:344
+#: core/class-text.php:347
 msgid "Limit the amount of nearest pickup points shown."
 msgstr "Rajoita noutopistelistassa näkyvien noutopisteiden lukumäärää."
 
@@ -470,11 +484,11 @@ msgstr "Rajoita noutopistelistassa näkyvien noutopisteiden lukumäärää."
 msgid "Link to %s website"
 msgstr "Linkki %s:n"
 
-#: core/class-text.php:356
+#: core/class-text.php:359
 msgid "List"
 msgstr "Listana"
 
-#: core/class-text.php:352
+#: core/class-text.php:355
 msgid "Menu"
 msgstr "Valikkona"
 
@@ -486,27 +500,27 @@ msgstr "Kauppias"
 msgid "Mode"
 msgstr "Tila"
 
-#: core/class-text.php:469
+#: core/class-text.php:472
 msgid "Names of the goods in the shipment"
 msgstr "Lähetyksessä olevat tuotteet"
 
-#: core/class-text.php:311
+#: core/class-text.php:314
 msgid "No automatic creation of shipping labels"
 msgstr "Ei automaattisesti pakettikorttien luomista"
 
-#: core/class-text.php:303
+#: core/class-text.php:306
 msgid "No order status change"
 msgstr "Ei tilan muutosta"
 
-#: core/class-admin.php:984
+#: core/class-admin.php:1071
 msgid "No pickup points were found"
 msgstr "Noutopisteitä ei löytynyt"
 
-#: core/class-text.php:425
+#: core/class-text.php:428
 msgid "No pickup points were found. Check the address."
 msgstr "Noutopisteitä ei löytynyt. Tarkista osoite."
 
-#: core/class-admin.php:920 core/class-text.php:51
+#: core/class-text.php:51 core/class-admin.php:997
 msgid "No shipping"
 msgstr "Ei toimitusta"
 
@@ -514,17 +528,17 @@ msgstr "Ei toimitusta"
 msgid "No shipping class cost (vat included)"
 msgstr "Oletushinta toimitusluokalle (ALV sisältyy hintaan)"
 
-#: core/class-admin.php:846
+#: core/class-admin.php:920
 msgid "No shipping method configured! Configure shipping method from settings."
 msgstr "Ei asetettua toimitustapaa! Aseta toimitustapa asetuksista."
 
 #: core/class-check-tool.php:197 core/class-check-tool.php:220
 msgid "Not found"
-msgstr ""
+msgstr "Ei löytynyt"
 
 #: core/class-check-tool.php:119 core/class-check-tool.php:139
 msgid "Not installed"
-msgstr ""
+msgstr "Ei asennettu"
 
 #: core/class-text.php:128
 msgid "Not now"
@@ -536,7 +550,7 @@ msgstr "Huom"
 
 #: core/class-check-tool.php:199
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. Vendor name, not translatable
 #: core/class-text.php:73
@@ -550,7 +564,7 @@ msgstr ""
 "tai soveltuvia. Tämän toimitustavan käyttö ei ole vaadittu jotta voi käyttää "
 "Pakettikaupan pluginia."
 
-#: core/class-text.php:465
+#: core/class-text.php:468
 msgid "Order number"
 msgstr "Tilausnumero"
 
@@ -558,11 +572,11 @@ msgstr "Tilausnumero"
 msgid "Order Processing"
 msgstr "Tilauksen käsittely"
 
-#: core/class-admin.php:1021
+#: core/class-admin.php:1108
 msgid "Original shipping..."
 msgstr "Alkuperäinen toimitustapa..."
 
-#: core/class-frontend.php:567
+#: core/class-frontend.php:551
 msgid "Other"
 msgstr "Muu noutopiste"
 
@@ -586,39 +600,36 @@ msgstr ""
 "Pakettikauppa-toimitustapa WooCommercelle. Integroi Postin, Smartshipin, "
 "Matkahuollon, DB Schenkerin ja muut palvelut yhden toimitustavan alle."
 
-#: core/class-admin.php:894 core/class-admin.php:960
+#: core/class-admin.php:971 core/class-admin.php:1047
 msgid "Parcel count"
 msgstr "Pakettien määrä"
 
-#: core/class-admin.php:566
-msgid "Phone"
-msgstr ""
-
 #: core/class-check-tool.php:76
 msgid "PHP version"
-msgstr ""
+msgstr "PHP:n versio"
 
-#: core/class-text.php:441
+#: core/class-text.php:444
 msgid "Pickup address"
 msgstr "Noutopisteen osoite"
 
 #. 1: Name 2: Shipment tracking code
-#: core/class-admin.php:636 core/class-admin.php:1453 core/class-admin.php:1455
-#: core/class-admin.php:1464 core/class-admin.php:1466
-#: core/class-frontend.php:365 core/class-frontend.php:366
-#: core/class-frontend.php:585
+#: core/class-admin.php:705 core/class-admin.php:1570 core/class-admin.php:1572
+#: core/class-admin.php:1581 core/class-admin.php:1583
+#: templates/pakettikauppa/myaccount-order.php:10
+#: templates/pakettikauppa/checkout-pickup.php:14
+#: templates/pakettikauppa/checkout-pickup.php:15
 msgid "Pickup point"
 msgstr "Noutopiste"
 
-#: core/class-text.php:340
+#: core/class-text.php:343
 msgid "Pickup point search limit"
 msgstr "Noutopistehaun rajoitus"
 
-#: core/class-shipping-method.php:370
+#: core/class-shipping-method.php:331
 msgid "Pickup points"
-msgstr ""
+msgstr "Noutopisteet"
 
-#: core/class-admin.php:779
+#: core/class-admin.php:850
 #| msgid ""
 #| "Please add shipping info to the order to manage Pakettikauppa shipments."
 msgid "Please add shipping info to the order to manage shipments."
@@ -626,14 +637,14 @@ msgstr ""
 "Lisää tilaukselle vastaanottaja hallinnoidaksesi Pakettikauppa-"
 "toimitustapoja."
 
-#: core/class-frontend.php:609
+#: core/class-frontend.php:592
 msgid "Please choose a pickup point."
 msgstr "Noutopistettä ei ole valittu."
 
 #. %1$s: link to WooCommerce shipping zone setting page
 #. %2$s: link to external WooCommerce documentation
 #: core/class-text.php:190
-#, fuzzy, php-format
+#, php-format
 #| msgid ""
 #| "Please configure the shipping methods of the currently active shipping "
 #| "zones to use Pakettikauppa shipping. Note that this plugin requires "
@@ -659,7 +670,7 @@ msgstr ""
 "Syötä kauppiaan nimi- ja osoitetiedot alle. Näitä tietoja käytetään muun "
 "muassa pakettikorteissa lähettäjänä."
 
-#: core/class-text.php:336
+#: core/class-text.php:339
 msgid ""
 "Plugin can upload shipping label to an URL when creating shipping label. "
 "Define URL if you want to upload PDF."
@@ -668,7 +679,7 @@ msgstr ""
 "pakettikorttia luodaan. Määrittele URL, mikäli haluat lähettää luodun PDF:n "
 "sinne."
 
-#: core/class-text.php:332
+#: core/class-text.php:335
 msgid "Post shipping label to URL"
 msgstr "Lähetä pakettikortit URLiin"
 
@@ -676,7 +687,7 @@ msgstr "Lähetä pakettikortit URLiin"
 msgid "Posti Shipping diagnostic tool"
 msgstr "Posti Shipping diagnoosi"
 
-#: core/class-shipment.php:372
+#: core/class-shipment.php:388
 msgid "Posting label to URL failed!"
 msgstr "Pakettikortin lähettäminen URLiin epäonnistui!"
 
@@ -688,15 +699,15 @@ msgstr "Lähetyksen EDI-tiedot vastaanotettu lähettäjältä"
 msgid "Price (vat included)"
 msgstr "Hinta (ALV sisältyy hintaan)"
 
-#: core/class-admin.php:667 core/class-admin.php:696
+#: core/class-admin.php:736 core/class-admin.php:766
 msgid "Print"
 msgstr "Tulosta"
 
-#: core/class-shipment.php:351
+#: core/class-shipment.php:367
 msgid "Print document"
 msgstr "Pakettikortti"
 
-#: core/class-text.php:320
+#: core/class-text.php:323
 msgid "Print labels"
 msgstr "Tulosta pakettikortit"
 
@@ -704,7 +715,7 @@ msgstr "Tulosta pakettikortit"
 msgid "Production environment"
 msgstr "Tuotantotila"
 
-#: core/class-admin.php:664
+#: core/class-admin.php:733
 msgid "Products"
 msgstr "Tuotteet"
 
@@ -712,41 +723,45 @@ msgstr "Tuotteet"
 msgid "Ready!"
 msgstr "Valmis!"
 
-#: core/class-admin.php:671
+#: core/class-admin.php:181
+msgid "Received Post ID is not a number"
+msgstr "Vastaanotettu Post ID ei ole numero"
+
+#: core/class-admin.php:740
 msgid "Refresh"
 msgstr "Päivitä"
 
-#: core/class-admin.php:556 core/class-admin.php:907
+#: core/class-admin.php:578 core/class-admin.php:619 core/class-admin.php:984
 msgid "Requested pickup point"
 msgstr "Valittu noutopiste"
 
-#: core/class-text.php:453
+#: core/class-text.php:456
 msgid "Restart setup wzard"
 msgstr "Uudelleen konfiguroi asetukset"
 
-#: core/class-admin.php:862
+#: core/class-admin.php:936
 msgid "Return labels"
 msgstr "Palautus pakettikortit"
 
-#: core/class-admin.php:983 core/class-frontend.php:499
+#: core/class-admin.php:1070 templates/pakettikauppa/checkout-pickup.php:32
 msgid "Search"
 msgstr "Hae"
 
-#: core/class-admin.php:980
+#: core/class-admin.php:1067
 msgid "Search pickup points"
 msgstr "Etsi noutopisteitä"
 
-#: core/class-text.php:445
+#: core/class-text.php:448
 msgid "Search pickup points near you by typing your address above."
 msgstr ""
 "Etsi lähelläsi olevia noutopisteitä kirjoittamalla osoitteesi yläpuolella "
 "olevaan kenttään."
 
-#: core/class-admin.php:971
+#: core/class-admin.php:1058
 msgid "Select"
 msgstr "Valitse"
 
-#: core/class-frontend.php:529
+#: core/class-frontend.php:513
 msgid "Select a pickup point"
 msgstr "Valitse noutopiste"
 
@@ -754,7 +769,7 @@ msgstr "Valitse noutopiste"
 msgid "Select one shipping method"
 msgstr "Valitse yksi toimitustapa"
 
-#: core/class-admin.php:987
+#: core/class-admin.php:1074
 msgid "Select pickup point"
 msgstr "Valitse noutopiste"
 
@@ -764,54 +779,54 @@ msgstr "Valitse noutopiste"
 msgid "Selected shipping method: %s"
 msgstr "Valittu toimitustapa: %s"
 
-#: core/class-admin.php:853
+#: core/class-admin.php:927
 msgid "Send order"
-msgstr ""
+msgstr "Lähetä tilaus"
 
-#: core/class-text.php:368
+#: core/class-text.php:371
 msgid "Sender address"
 msgstr "Lähettäjän osoite"
 
-#: core/class-text.php:376
+#: core/class-text.php:379
 msgid "Sender city"
 msgstr "Lähettäjän kaupunki"
 
-#: core/class-text.php:380
+#: core/class-text.php:383
 msgid "Sender country"
 msgstr "Lähettäjän maa"
 
-#: core/class-text.php:388
+#: core/class-text.php:391
 msgid "Sender email"
 msgstr "Lähettäjän sähköposti"
 
-#: core/class-text.php:364
+#: core/class-text.php:367
 msgid "Sender name"
 msgstr "Lähettäjän nimi"
 
-#: core/class-text.php:384
+#: core/class-text.php:387
 msgid "Sender phone"
 msgstr "Lähettäjän puhelin"
 
-#: core/class-text.php:372
+#: core/class-text.php:375
 msgid "Sender postal code"
 msgstr "Lähettäjän postinumero"
 
 #. %s: Settings page url
-#: core/class-admin.php:935
+#: core/class-admin.php:1012
 #, php-format
 msgid "Service not working. Please check <a href=\"%s\">settings</a>."
 msgstr "Palvelu ei toimi. Tarkistathan asetukset."
 
-#: core/class-admin.php:652
+#: core/class-admin.php:721
 msgid "Services"
 msgstr "Lisäpalvelut"
 
-#: core/class-text.php:412
+#: core/class-text.php:415
 msgid "Setup wizard"
-msgstr ""
+msgstr "Ohjattu asennus"
 
 #. @codingStandardsIgnoreLine
-#: core/class-admin.php:1359
+#: core/class-admin.php:1469
 msgid "Shipment tracking code is not defined."
 msgstr "Lähetystä ei löytynyt annetulla seurantanumerolla."
 
@@ -827,7 +842,7 @@ msgstr "Toimituksen hinta"
 msgid "Shipping cost  (vat included)"
 msgstr "Toimituksen hinta (ALV sisältyy hintaan)"
 
-#: core/class-admin.php:856
+#: core/class-admin.php:930
 msgid "Shipping labels"
 msgstr "Pakettikortit"
 
@@ -847,29 +862,29 @@ msgstr "Toimitustapojen määritykset"
 msgid "Shipping settings"
 msgstr "Toimitustapojen asetukset"
 
-#: core/class-text.php:449
+#: core/class-text.php:452
 msgid "Show pickup point override in checkout"
 msgstr "Näytä noutopisteen yliajo kassalla"
 
-#: core/class-text.php:348
+#: core/class-text.php:351
 msgid "Show pickup points as"
 msgstr "Näytä noutopisteet"
 
-#: core/class-text.php:416
+#: core/class-text.php:419
 msgid "Show shipping method"
-msgstr ""
+msgstr "Näytä toimitustapa"
 
 #. %s: Vendor name
-#: core/class-admin.php:489
+#: core/class-admin.php:492
 #, php-format
 msgid "Show site %s"
-msgstr ""
+msgstr "Näytä sivusto: %s"
 
 #: core/class-text.php:132
 msgid "Skip this step"
 msgstr "Ohita tämä vaihe"
 
-#: core/class-text.php:473
+#: core/class-text.php:476
 msgid "SKU codes of the goods in the shipment"
 msgstr "Lähetyksessä olevat SKU:t"
 
@@ -877,11 +892,11 @@ msgstr "Lähetyksessä olevat SKU:t"
 msgid "Start the setup wizard"
 msgstr "Käynnistä asetuksien konfigurointi"
 
-#: core/class-admin.php:631
+#: core/class-admin.php:700
 msgid "Status"
 msgstr "Tila"
 
-#: core/class-text.php:360
+#: core/class-text.php:363
 msgid "Store owner information"
 msgstr "Kauppiaan tiedot"
 
@@ -891,7 +906,6 @@ msgstr "Testaustila"
 
 #. %s: Vendor full name
 #: core/class-text.php:149
-#, fuzzy
 #| msgid ""
 #| "Thank you for installing WooCommerce Pakettikauppa! This wizard will "
 #| "guide you through the setup process to get you started."
@@ -904,14 +918,22 @@ msgstr ""
 "mahdollisimman vaivatonta."
 
 #. %s: Vendor full name
-#: core/class-admin.php:100 core/class-admin.php:126
+#: core/class-admin.php:126 core/class-admin.php:152
 #, php-format
 msgid ""
 "Thank you for installing %s! To get started smoothly, please open our setup "
 "wizard."
 msgstr ""
+"Kiitos WooCommerce Pakettikauppa -lisäosan asentamisesta! Aloittaaksesi "
+"vaivattomasti, käynnistä lisäosan ohjattu asennus."
 
-#: core/class-admin.php:192
+#: core/class-product.php:287
+msgid ""
+"The country where the goods originated, e.g. were produced/manufactured or "
+"assembled."
+msgstr "Tuotteiden alkuperämaa missä tuote on valmistettu/tuotettu/koottu."
+
+#: core/class-product.php:279
 msgid ""
 "The HS tariff number must be based on the Harmonized Commodity Description "
 "and Coding System developed by the World Customs Organization."
@@ -919,7 +941,7 @@ msgstr ""
 "Harmonisoitu tullin tariffinumero, joka tulee ilmoittaa kaupallisessa "
 "tarkoituksessa lähetettäville tavaroille."
 
-#: core/class-text.php:457
+#: core/class-text.php:460
 msgid ""
 "The pickup point you've chosen is not available for public access. Are you "
 "sure that you can retrieve the package?"
@@ -940,32 +962,44 @@ msgid ""
 msgstr ""
 "Pakettikorttia ei luotu, koska tilauksella ei ole validia toimitustapaa."
 
-#: core/class-admin.php:669 core/class-admin.php:697
-#: core/class-shipment.php:352
+#: core/class-admin.php:562
+msgid "Total weight of dangerous goods"
+msgstr "Vaarallisten aineiden kokonaispaino"
+
+#: core/class-shipment.php:368 core/class-admin.php:738
+#: core/class-admin.php:767
 msgid "Track"
 msgstr "Seuranta"
 
-#: core/class-admin.php:1444 core/class-admin.php:1446
+#: core/class-admin.php:1587
+msgid "track your order"
+msgstr "seurata lähetystä"
+
+#: core/class-admin.php:1561 core/class-admin.php:1563
 msgid "Tracking"
 msgstr "Lähetysseuranta"
 
 #. %s: Error message
-#: core/class-shipment.php:986
+#: core/class-shipment.php:1014
 #, php-format
 msgid "Tracking code creation failed: %s"
-msgstr ""
+msgstr "Seurantakoodin luonti epäonnistui: %s"
 
-#: core/class-admin.php:1222
+#: core/class-admin.php:1325
 msgid "Unable to create return label for this shipment type."
 msgstr "Palautuslähetystä ei voitu luoda automaattisesti tälle lähetystavalle."
 
-#: core/class-shipment.php:782
-msgid "Unknown error"
-msgstr ""
+#: core/class-product.php:285
+msgid "Unknown"
+msgstr "Tuntematon"
 
-#: core/class-admin.php:660
+#: core/class-shipment.php:808
+msgid "Unknown error"
+msgstr "Tuntematon virhe"
+
+#: core/class-admin.php:729
 msgid "Unknown product"
-msgstr ""
+msgstr "Tuntematon tuote"
 
 #: core/class-shipment.php:131
 #, php-format
@@ -973,16 +1007,16 @@ msgstr ""
 msgid "Unknown status"
 msgstr "Tuntematon tila"
 
-#: core/class-admin.php:487
+#: core/class-admin.php:490
 msgid "Visit Website"
-msgstr ""
+msgstr "Vieraile kotisivulla"
 
-#: core/class-text.php:299
+#: core/class-text.php:302
 msgid "When creating shipping label change order status to"
 msgstr "Kun pakettikortti luodaan, vaihda tilauksen tila seuraavaksi"
 
 #. order status, pretranslated
-#: core/class-text.php:316
+#: core/class-text.php:319
 #, php-format
 msgid "When order status is \"%s\""
 msgstr "Kun tilauksen tila on ”%s”"
@@ -991,6 +1025,10 @@ msgstr "Kun tilauksen tila on ”%s”"
 #: core/class-check-tool.php:91
 #, php-format
 msgid "WooCommerce %s version"
+msgstr "WooCommercen %s versio"
+
+#: core/class-text.php:288
+msgid "WooCommerce > Settings > Shipping > Shipping zones"
 msgstr ""
 
 #. Name of the plugin
@@ -999,38 +1037,36 @@ msgstr "WooCommerce Pakettikauppa"
 
 #: core/class-check-tool.php:85
 msgid "WooCommerce version"
-msgstr ""
+msgstr "WooCommercen versio"
 
 #: core/class-check-tool.php:82
 msgid "Wordpress version"
-msgstr ""
+msgstr "Wordpressin versio"
 
-#. 1: Shipment tracking URL 2: Shipment tracking code
-#: core/class-admin.php:1470
+#. 1: Shipment tracking link with text "track your order" 2: Shipment tracking code
+#: core/class-admin.php:1587
+#, php-format
+msgid "You can %1$s with tracking code %2$s."
+msgstr "Voit %1$s lähetystunnuksella %2$s."
+
+#. %1$s: Steps to Shipping zones page
+#. %2$s: WooCommerce URL, not translatable
+#: core/class-text.php:287
+#, php-format
+msgid ""
+"You can activate new shipping method to checkout in %1$s. For more "
+"information, see %2$s"
+msgstr ""
+"Voit kytkeä päälle toimitustapoja kassalle toimitusluokan asetuksista: %1$s. "
+"Lisätietoja, katso %2$s."
+
+#. Shipment tracking URL
+#: core/class-admin.php:1576
 #, php-format
 #| msgid ""
-#| "You can <a href=\"%1$s\">track your order</a> with tracking code %2$s."
-msgid ""
-"You can <a href=\"%1$s\">track your order</a> with tracking code <b>%2$s</b>."
-msgstr "Voit <a href=\"%1$s\">seurata lähetystä</a> lähetystunnuksella %2$s."
-
-#. %1$s: WooCommerce URL, not translatable
-#: core/class-text.php:285
-#, php-format
-msgid ""
-"You can activate new shipping method to checkout in <b>WooCommerce > "
-"Settings > Shipping > Shipping zones</b>. For more information, see <a "
-"target=\"_blank\" href=\"%1$s\">%1$s</a>"
+#| "You can track your order at %1$s.\n"
+#| "\n"
+msgid "You can track your order at %1$s."
 msgstr ""
-"Voit kytkeä päälle toimitustapoja kassalle toimitusluokan asetuksista: <b>"
-"WooCommerce > Settings > Shipping > Shipping zones</b>. Lisätietoja, katso "
-"<a target=”_blank” href=”%1$s”>%1$s</a>"
-
-#. Shipment tracking url
-#: core/class-admin.php:1459
-#, php-format
-msgid ""
-"You can track your order at %1$s.\n"
 "\n"
-msgstr ""
-"Voit seurata <a href=\"%1$s\">seurata lähetystä täältä</a>.\n"
+"Voit seurata seurata lähetystäsi täältä: %1$s"
